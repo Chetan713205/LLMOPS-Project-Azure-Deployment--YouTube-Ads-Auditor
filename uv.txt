@@ -1,0 +1,12 @@
+______________________________POWERSHELL______________________________
+
+irm https://astral.sh/uv/install.ps1 | iex
+
+$env:Path = "C:\Users\chetan.tiwari\.local\bin;$env:Path"
+
+uv --version
+
+uv init --app
+
+
+uv add azure-identity
